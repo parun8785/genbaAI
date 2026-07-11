@@ -1,0 +1,4 @@
+body { font-family: Arial, sans-serif; margin: 0; background: #f5f7fb; color: #111827; }
+main { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.card { background: white; border-radius: 12px; padding: 1.25rem; box-shadow: 0 6px 18px rgba(0,0,0,0.06); margin-bottom: 1rem; }
+button, textarea, input { font: inherit; }

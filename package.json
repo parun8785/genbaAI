@@ -1,0 +1,13 @@
+{
+  "name": "site-ai-platform",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace apps/web",
+    "api": "uvicorn apps.api.main:app --reload --port 8000",
+    "test:api": "pytest apps/api/tests"
+  }
+}
